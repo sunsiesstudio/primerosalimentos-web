@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="apple-itunes-app" content="app-id=6825301376">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Primeros Alimentos · Planifica lo que come tu bebé</title>
 <meta name="description" content="La app para planificar los primeros alimentos de tu bebé, en español y con las recomendaciones de la AEP. Gratis, en el móvil o el ordenador.">
@@ -351,7 +352,7 @@ footer{background:#0b0b24}
         <a class="store" data-store="ios" target="_blank" rel="noopener">App Store</a>
         <a class="store" data-store="android" target="_blank" rel="noopener">Google Play</a>
       </div>
-      <p class="ctan" data-i18n="cta_n">Desde el navegador del móvil o del ordenador. Sin descargar nada.</p>
+      <p class="ctan" data-i18n="cta_n">Para iPhone, o desde el navegador del móvil o del ordenador.</p>
     </div>
   </div>
 </header>
@@ -519,7 +520,7 @@ const I18N={
   _title:"Primeros Alimentos · Planifica el que menja el teu nadó",
   _desc:"L'app per planificar els primers aliments del teu nadó, amb les recomanacions de l'AEP. Gratis, al mòbil o a l'ordinador.",
   lang_l:"Idioma",
-  soon:"<i></i>Ja disponible, gratis",cta:"Començar gratis",cta_n:"Des del navegador del mòbil o de l'ordinador. Sense descarregar res.",
+  soon:"<i></i>Ja disponible, gratis",cta:"Començar gratis",cta_n:"Per a iPhone, o des del navegador del mòbil o de l'ordinador.",
   h1:"Planifica el&nbsp;que&nbsp;menja el&nbsp;teu&nbsp;nadó",
   lead:"El que m'hauria encantat tenir quan el meu nadó va començar a menjar.",
   gift:"Apunta't i et regalo la <b>guia per començar</b>.",
@@ -576,7 +577,7 @@ const I18N={
   _title:"Primeros Alimentos · Plan what your baby eats",
   _desc:"The app to plan your baby's first foods, following the recommendations of the Spanish Association of Pediatrics (AEP). Free, on your phone or computer.",
   lang_l:"Language",
-  soon:"<i></i>Available now, free",cta:"Start for free",cta_n:"Right in your phone or computer browser. Nothing to download.",
+  soon:"<i></i>Available now, free",cta:"Start for free",cta_n:"On iPhone, or right in your phone or computer browser.",
   h1:"Plan what your&nbsp;baby&nbsp;eats",
   lead:"What I wish I'd had when my baby started eating.",
   gift:"Sign up and get my <b>starter guide</b> for free.",
@@ -793,7 +794,7 @@ document.querySelectorAll(".phone img").forEach(img=>{const f=()=>img.closest(".
 
 /* ======= Tiendas: pon aquí el enlace cuando la app esté publicada en cada tienda.
    Mientras estén vacíos, los botones no se ven. ======= */
-const STORES={ios:"",android:""};
+const STORES={ios:"https://apps.apple.com/es/app/primeros-alimentos/id6825301376",android:""};
 (()=>{let any=0;document.querySelectorAll("[data-store]").forEach(a=>{const u=STORES[a.dataset.store];if(u){a.href=u;any=1}else a.remove()});if(any)document.querySelector(".stores").hidden=false})();
 
 /* ======= Email para la guía (Firestore + MailerLite) ======= */
