@@ -335,6 +335,11 @@ footer{background:#0b0b24}
 .okcom{display:block;margin:16px auto 0;font-weight:700;color:var(--terra);text-decoration:none}.okcom:hover{text-decoration:underline}
 
 /* ===== Portada: El comedor en directo de fondo ===== */
+.cap{position:absolute;z-index:3;top:calc(66px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(340px,calc(100% - 40px));text-align:center;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1.5px solid var(--line);border-radius:18px;padding:10px 16px;text-decoration:none;color:var(--ink);box-shadow:0 8px 24px rgba(20,18,60,.12)}
+.cap b{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;letter-spacing:.03em;color:var(--terra);font-size:1.05rem}
+.cap span{display:block;font-size:.84rem;line-height:1.35}
+.logo.tl{width:min(170px,50%)!important;margin:-6px auto 4px!important}
+@media (min-width:900px){.cap{left:auto;right:48px;transform:none;top:90px}}
 .hero.hlive{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 0 calc(22px + env(safe-area-inset-bottom,0px))!important;min-height:100svh}
 .hero.hlive .bag{display:none}
 .scene{position:absolute;inset:0;z-index:0;background:var(--bg)}
@@ -373,12 +378,13 @@ footer{background:#0b0b24}
     <iframe class="cmdf" title="El comedor en directo" tabindex="-1" data-src="/comedor/?embed"></iframe>
     <div class="shade"></div>
   </div>
-  <div class="sign" data-obs><i></i><i></i><svg class="logo" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg></div>
+  <a class="cap" href="/comedor/" data-obs><b data-i18n="cap_h">El comedor</b><span data-i18n="cap_p">Lo que están comiendo ahora mismo los bebés que usan la app</span></a>
   <span class="soon" data-obs data-i18n="live"><i></i>En directo</span>
   <nav class="tnav"><a href="/blog/">Blog</a></nav>
   <div class="bag" id="bag" aria-hidden="true"></div>
 
   <div class="hc ticket">
+    <svg class="logo tl" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg>
     
     <h1 data-obs data-i18n="h1">Planifica lo&nbsp;que&nbsp;come tu&nbsp;bebé</h1>
     <p class="lead" data-obs data-i18n="lead">Lo que me habría encantado tener cuando mi bebé empezó a comer.</p>
@@ -390,7 +396,7 @@ footer{background:#0b0b24}
         <a class="store" data-store="android" target="_blank" rel="noopener">Google Play</a>
       </div>
       <p class="ctan" data-i18n="cta_n">Para iPhone, o desde el navegador del móvil o del ordenador.</p>
-      <a class="incom" href="/comedor/" data-i18n="in_com">Esto es El comedor: lo que comen ahora mismo los bebés que usan la app. Entra a verlo →</a>
+      <a class="incom" href="/comedor/" data-i18n="in_com">Ver El comedor en grande →</a>
     </div>
   </div>
 </header>
@@ -547,7 +553,7 @@ const I18N={
   _title:"Primeros Alimentos · Planifica el que menja el teu nadó",
   _desc:"L'app per planificar els primers aliments del teu nadó, amb les recomanacions de l'AEP. Gratis, al mòbil o a l'ordinador.",
   lang_l:"Idioma",
-  soon:"<i></i>Ja disponible, gratis",live:"<i></i>En directe",in_com:"Això és El menjador: el que mengen ara mateix els nadons que fan servir l'app. Entra a veure-ho →",cta:"Començar gratis",cta_n:"Per a iPhone, o des del navegador del mòbil o de l'ordinador.",
+  soon:"<i></i>Ja disponible, gratis",live:"<i></i>En directe",in_com:"Veure El menjador en gran →",cap_h:"El menjador",cap_p:"El que estan menjant ara mateix els nadons que fan servir l'app",cta:"Començar gratis",cta_n:"Per a iPhone, o des del navegador del mòbil o de l'ordinador.",
   h1:"Planifica el&nbsp;que&nbsp;menja el&nbsp;teu&nbsp;nadó",
   lead:"El que m'hauria encantat tenir quan el meu nadó va començar a menjar.",
   gift:"Apunta't i et regalo la <b>guia per començar</b>.",
@@ -604,7 +610,7 @@ const I18N={
   _title:"Primeros Alimentos · Plan what your baby eats",
   _desc:"The app to plan your baby's first foods, following the recommendations of the Spanish Association of Pediatrics (AEP). Free, on your phone or computer.",
   lang_l:"Language",
-  soon:"<i></i>Available now, free",live:"<i></i>Live",in_com:"This is The dining room: what the babies using the app are eating right now. Step inside →",cta:"Start for free",cta_n:"On iPhone, or right in your phone or computer browser.",
+  soon:"<i></i>Available now, free",live:"<i></i>Live",in_com:"See the dining room up close →",cap_h:"The dining room",cap_p:"What the babies using the app are eating right now",cta:"Start for free",cta_n:"On iPhone, or right in your phone or computer browser.",
   h1:"Plan what your&nbsp;baby&nbsp;eats",
   lead:"What I wish I'd had when my baby started eating.",
   gift:"Sign up and get my <b>starter guide</b> for free.",

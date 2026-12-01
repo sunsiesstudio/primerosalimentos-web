@@ -119,7 +119,7 @@ body.sh header{opacity:0}
 <script>window.PA_LIVE=1;
 /* ?embed: el comedor de fondo en la portada de la web. Sin botones ni fichas, girando despacio. */
 window.PA_EMBED=/[?&]embed\b/.test(location.search);if(window.PA_EMBED)document.documentElement.classList.add('embed')</script>
-<style>html.embed header,html.embed .sheet,html.embed .toast,html.embed #tags{display:none!important}</style>
+<style>html.embed header,html.embed .sheet,html.embed #tags{display:none!important}html.embed .toast{bottom:22%;pointer-events:none!important}@media(min-width:900px){html.embed .toast{bottom:auto;top:46%;left:72%}}</style>
 </head>
 <body>
 <canvas id="c"></canvas>
@@ -1066,8 +1066,10 @@ function topFood(){const c={};TODAY.forEach(d=>d.ings.forEach(n=>{if(!COND.inclu
  const MI={"D": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><path d=\"M4 18h16M7 18a5 5 0 0 1 10 0M12 7V4M5.6 11.6 3.5 9.5M18.4 11.6l2.1-2.1\"/></svg>", "C": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"12\" cy=\"13\" r=\"6\"/><path d=\"M3 5v5a2 2 0 0 0 2 2v8M5 5v4M21 5c-2 1-2 4-2 6h2v9\"/></svg>", "M": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 8c-3-2-7 0-7 5s3 8 5 8c1 0 1.4-.5 2-.5s1 .5 2 .5c2 0 5-3 5-8s-4-7-7-5Z\"/><path d=\"M12 8c0-2 1-4 3-5\"/></svg>", "N": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"><path d=\"M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z\"/></svg>"};$('nB').textContent=TODAY.length;$('chipB').setAttribute('aria-label',`${TODAY.length} ${TODAY.length===1?'bebé':'bebés'}`);$('mealI').innerHTML=MI[SL.k];$('chipM').setAttribute('aria-label',(SL.open?'En directo: ':'')+SL.pl+' de hoy');$('liveDot').style.display=SL.open?'':'none';
  return}
 let tt,toastI=-1;function toast(d){const el=$('toast');toastI=TODAY.indexOf(d);el.innerHTML=`<span class="ico">${dishSvg(d.ings.filter(n=>!COND.includes(n)))}</span><div><small></small><b></b></div>`;
- el.querySelector('small').textContent=`Acaba de comer · bebé de ${MONTHS(d.m)}`;el.querySelector('b').textContent=d.dish;el.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('show'),4200)}
+ el.querySelector('small').textContent=`${window.PA_EMBED?'Hoy ha comido':'Acaba de comer'} · bebé de ${MONTHS(d.m)}`;el.querySelector('b').textContent=d.dish;el.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('show'),4200)}
 
+// en la portada (?embed) va enseñando, uno a uno, lo que han comido hoy los bebés
+if(window.PA_EMBED){let ei=0;setTimeout(()=>{const go=()=>{if(TODAY.length)toast(TODAY[ei++%TODAY.length])};go();setInterval(go,5200)},2500)}
 // datos: de ejemplo en la demo, reales y anónimos en la web
 const LIVE=!!window.PA_LIVE;
 const FS='https://firestore.googleapis.com/v1/projects/primeros-alimentos/databases/(default)/documents/publico/comedor?key=AIzaSyBS8bb9UlOaOCJE92cpWE4nAqIFDuerypQ';
