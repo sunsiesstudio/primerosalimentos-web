@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Primeros Alimentos · Lista de espera</title>
-<meta name="description" content="La app para planificar los primeros alimentos de tu bebé, en español y con las recomendaciones de la AEP. Apúntate a la lista de espera y descárgate gratis la guía para empezar.">
+<title>Primeros Alimentos · Planifica lo que come tu bebé</title>
+<meta name="description" content="La app para planificar los primeros alimentos de tu bebé, en español y con las recomendaciones de la AEP. Gratis, en el móvil o el ordenador.">
 <meta property="og:title" content="Primeros Alimentos">
-<meta property="og:description" content="Planifica los primeros alimentos de tu bebé. Sale muy pronto. Apúntate y llévate la guía gratis.">
+<meta property="og:description" content="Planifica los primeros alimentos de tu bebé, gratis y siguiendo las recomendaciones de la AEP.">
 <meta property="og:image" content="https://www.primerosalimentos.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -83,13 +83,14 @@ input[type=email]:focus{border-color:var(--green)}
 .err:empty{display:none}
 .done{text-align:center}
 .step .txt>p.sd{font-weight:400;color:var(--mute);font-size:1.02rem;line-height:1.65;max-width:30em;margin:0}
+.cta{display:flex;flex-direction:column;align-items:center;gap:14px}.btn.big{font-size:1.08rem;padding:16px 34px}.stores{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.store{padding:10px 18px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);font-weight:700;color:inherit;text-decoration:none}.ctan{margin:0;font-size:.85rem;opacity:.75}
 .guide .wl{max-width:none;margin-left:0;margin-right:0}
 .done>svg{width:40px;height:40px;margin:0 auto 14px!important}
 .done h3{margin:4px 0 8px;font-size:1.7rem;color:var(--green);line-height:1.1}
 .done p{margin:0 0 18px;color:var(--mute);font-size:.95rem}
 .done .btns{display:flex;flex-direction:column;align-items:center;gap:6px}.done .btns .btn{width:100%}
 .done .share{background:none;border:0;padding:10px;color:var(--green);font:700 .92rem Montserrat,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-body.wl-done .lead{display:none}body.wl-done h1{margin-bottom:22px!important}
+
 
 .game{position:relative;z-index:2;margin:16px 0 0;display:inline-flex;align-items:center;gap:10px;padding:7px 16px;line-height:1.35;border-radius:99px;background:color-mix(in srgb,var(--card) 88%,transparent);border:1.5px solid var(--line);font-size:.85rem;font-weight:600;pointer-events:none;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .game b{color:var(--green);font-weight:800}
@@ -335,7 +336,7 @@ footer{background:#0b0b24}
 <body>
 
 <header class="hero" id="top">
-  <span class="soon" data-obs data-i18n="soon"><i></i>Sale muy pronto</span>
+  <span class="soon" data-obs data-i18n="soon"><i></i>Ya disponible, gratis</span>
   <nav class="tnav"><a href="/blog/">Blog</a></nav>
   <div class="bag" id="bag" aria-hidden="true"></div>
 
@@ -344,16 +345,14 @@ footer{background:#0b0b24}
     <h1 data-obs data-i18n="h1">Planifica lo&nbsp;que&nbsp;come tu&nbsp;bebé</h1>
     <p class="lead" data-obs data-i18n="lead">Lo que me habría encantado tener cuando mi bebé empezó a comer.</p>
 
-    <form class="wl" data-obs data-form novalidate>
-      <p class="gift"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="5" width="26" height="31" rx="4" fill="#4a8760"/><rect x="11" y="10" width="18" height="3" rx="1.5" fill="#f7f4e8"/><rect x="11" y="16" width="13" height="3" rx="1.5" fill="#f7f4e8" opacity=".7"/><circle cx="27" cy="29" r="7" fill="#c96a47"/><path d="M27 25.5v6M24.5 29.5l2.5 2.5 2.5-2.5" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gift">Apúntate y te regalo la <b>guía para empezar</b>.</span></p>
-      <div class="row">
-        <label class="sr" for="em1" data-i18n="email_l">Tu email</label>
-        <input id="em1" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="tu@email.com" data-i18n-ph="ph">
-        <button class="btn" type="submit" data-i18n="join">Apuntarme</button>
+    <div class="cta" data-obs>
+      <a class="btn big" href="https://app.primerosalimentos.com/" data-i18n="cta">Empezar gratis</a>
+      <div class="stores" hidden>
+        <a class="store" data-store="ios" target="_blank" rel="noopener">App Store</a>
+        <a class="store" data-store="android" target="_blank" rel="noopener">Google Play</a>
       </div>
-      <label class="cons"><input type="checkbox" name="ok" required><span data-i18n="consent">Acepto recibir emails sobre la app. <a href="/privacy.html">Privacidad</a></span></label>
-      <p class="err" aria-live="polite"></p>
-    </form>
+      <p class="ctan" data-i18n="cta_n">Desde el navegador del móvil o del ordenador. Sin descargar nada.</p>
+    </div>
   </div>
 </header>
 
@@ -437,7 +436,7 @@ footer{background:#0b0b24}
       
       <h2 data-i18n="me_h">Por&nbsp;qué&nbsp;hice esta app</h2>
       <p data-i18n="me_p1">Soy Martina, diseñadora de producto y madre de Pol. Cuando empezó a comer probé las apps que había y ninguna me servía para lo de cada día: saber qué le tocaba, qué había probado ya y cómo se lo había dado.</p>
-      <p data-i18n="me_p2">Así que me hice la mía. Estas semanas la han probado otras mamás y papás, la hemos ido mejorando con lo que nos decían, y muy pronto la abro para todos.</p>
+      <p data-i18n="me_p2">Así que me hice la mía. Estas semanas la han probado otras mamás y papás, la hemos ido mejorando con lo que nos decían, y ya está abierta para todos.</p>
       <p class="sig">Martina</p>
       <a class="meli" href="https://www.linkedin.com/in/martinasoles" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13c0-2 1.3-3 3-3s3 1 3 3v4" stroke="#c96a47" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg><span data-i18n="me_li">Mi LinkedIn</span></a>
       </div>
@@ -490,7 +489,7 @@ footer{background:#0b0b24}
 </section>
 <footer>
   <div class="soc"><a href="https://www.instagram.com/primeros.alimentos/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Instagram</a></div>
-  <div class="links"><a href="/blog/">Blog</a><a href="/privacy.html" data-i18n="privacy">Privacidad</a><a href="/privacy.html#cookies" data-cookies>Cookies</a><a href="https://app.primerosalimentos.com/" data-i18n="login">Beta</a></div>
+  <div class="links"><a href="/blog/">Blog</a><a href="/privacy.html" data-i18n="privacy">Privacidad</a><a href="/privacy.html#cookies" data-cookies>Cookies</a><a href="https://app.primerosalimentos.com/" data-i18n="login">Entrar</a></div>
   <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="lang_l"><button type="button" data-lang="es" lang="es">Castellano</button><button type="button" data-lang="ca" lang="ca">Català</button><button type="button" data-lang="en" lang="en">English</button></div>
   <p data-i18n="foot">Información orientativa basada en las recomendaciones de la <a href="https://enfamilia.aeped.es/noticias/recomendaciones-asociacion-espanola-pediatria-sobre-alimentacion" target="_blank" rel="noopener">AEP</a>. Esta aplicación no ofrece diagnóstico médico ni sustituye la consulta con tu pediatra.</p>
 </footer>
@@ -504,7 +503,7 @@ footer{background:#0b0b24}
       <a class="btn" href="/guia-primeros-alimentos.pdf" target="_blank" rel="noopener" data-i18n="ok_pdf">Abrir la guía (PDF)</a>
       <button class="share" type="button" data-share data-i18n="ok_share">Pásasela a otra mamá o papá</button>
     </div>
-    <a class="okcom" href="/comedor/" data-i18n="ok_com">Mientras esperas, mira el comedor en directo →</a>
+    <a class="okcom" href="/comedor/" data-i18n="ok_com">Mira el comedor en directo →</a>
   </div>
 </template>
 
@@ -516,11 +515,11 @@ const LANGS=["es","ca","en"];
 const AEP='<a href="https://enfamilia.aeped.es/noticias/recomendaciones-asociacion-espanola-pediatria-sobre-alimentacion" target="_blank" rel="noopener">AEP</a>';
 const I18N={
  ca:{
-  cm_live:"En directe",cm_h:"El&nbsp;menjador",cm_p:"Mira en directe què estan menjant ara mateix els nadons que fan servir l'app. Cada nadó és un àpat que la seva família acaba d'apuntar, de manera anònima.",cm_btn:"Veure-ho en directe",ok_com:"Mentre esperes, mira el menjador en directe →",
-  _title:"Primeros Alimentos · Llista d'espera",
-  _desc:"L'app per planificar els primers aliments del teu nadó, amb les recomanacions de l'AEP. Apunta't a la llista d'espera i descarrega't la guia gratuïta per començar.",
+  cm_live:"En directe",cm_h:"El&nbsp;menjador",cm_p:"Mira en directe què estan menjant ara mateix els nadons que fan servir l'app. Cada nadó és un àpat que la seva família acaba d'apuntar, de manera anònima.",cm_btn:"Veure-ho en directe",ok_com:"Mira el menjador en directe →",
+  _title:"Primeros Alimentos · Planifica el que menja el teu nadó",
+  _desc:"L'app per planificar els primers aliments del teu nadó, amb les recomanacions de l'AEP. Gratis, al mòbil o a l'ordinador.",
   lang_l:"Idioma",
-  soon:"<i></i>Surt molt aviat",
+  soon:"<i></i>Ja disponible, gratis",cta:"Començar gratis",cta_n:"Des del navegador del mòbil o de l'ordinador. Sense descarregar res.",
   h1:"Planifica el&nbsp;que&nbsp;menja el&nbsp;teu&nbsp;nadó",
   lead:"El que m'hauria encantat tenir quan el meu nadó va començar a menjar.",
   gift:"Apunta't i et regalo la <b>guia per començar</b>.",
@@ -549,7 +548,7 @@ const I18N={
   me_alt:"La Martina amb el Pol",
   me_h:"Per&nbsp;què&nbsp;vaig fer aquesta app",
   me_p1:"Soc la Martina, dissenyadora de producte i mare del Pol. Quan va començar a menjar vaig provar les apps que hi havia i cap no em servia per al dia a dia: saber què li tocava, què havia tastat ja i com li havia donat.",
-  me_p2:"Així que me'n vaig fer una. Aquestes setmanes l'han provada altres mames i papes, l'hem anat millorant amb el que ens deien, i molt aviat l'obro per a tothom.",
+  me_p2:"Així que me'n vaig fer una. Aquestes setmanes l'han provada altres mames i papes, l'hem anat millorant amb el que ens deien, i ja està oberta per a tothom.",
   me_li:"El meu LinkedIn",
   g_h:"La&nbsp;teva guia gratuïta per&nbsp;començar",
   g1:"Quan començar i els senyals que està preparat",
@@ -562,22 +561,22 @@ const I18N={
   b1_t:"Quan començar amb l'alimentació complementària",b1_s:"Els 4 senyals que el teu nadó està preparat",
   b2_t:"Arcada o ennuegament",b2_s:"Com distingir-los i què fer",
   b_more:"Veure tots els articles",
-  privacy:"Privacitat",login:"Beta",
+  privacy:"Privacitat",login:"Entrar",
   foot:"Informació orientativa basada en les recomanacions de l'"+AEP+". Aquesta aplicació no ofereix diagnòstic mèdic ni substitueix la consulta amb el teu pediatre.",
   ok_h:"Ja&nbsp;hi&nbsp;ets!",ok_p:"La teva guia ja va cap al teu email.",ok_pdf:"Obrir la guia (PDF)",ok_share:"Passa-la a una altra mama o papa",
   err_email:"Revisa l'email, sembla que hi falta alguna cosa.",
   err_ok:"Marca la casella perquè et puguem escriure.",
   saving:"Desant…",
   err_save:"No s'ha pogut desar. Torna-ho a provar d'aquí a un moment.",
-  share:"Mira aquesta app per planificar els primers aliments del nadó. Surt molt aviat i regalen una guia per començar.",
+  share:"Mira aquesta app per planificar els primers aliments del nadó. És gratis i regalen una guia per començar.",
   copied:"Enllaç copiat"
  },
  en:{
-  cm_live:"Live",cm_h:"The&nbsp;dining&nbsp;room",cm_p:"Watch live what the babies using the app are eating right now. Each baby is a meal their family has just logged, anonymously.",cm_btn:"Watch it live",ok_com:"While you wait, watch the dining room live →",
-  _title:"Primeros Alimentos · Waitlist",
-  _desc:"The app to plan your baby's first foods, following the recommendations of the Spanish Association of Pediatrics (AEP). Join the waitlist and get the free starter guide.",
+  cm_live:"Live",cm_h:"The&nbsp;dining&nbsp;room",cm_p:"Watch live what the babies using the app are eating right now. Each baby is a meal their family has just logged, anonymously.",cm_btn:"Watch it live",ok_com:"Watch the dining room live →",
+  _title:"Primeros Alimentos · Plan what your baby eats",
+  _desc:"The app to plan your baby's first foods, following the recommendations of the Spanish Association of Pediatrics (AEP). Free, on your phone or computer.",
   lang_l:"Language",
-  soon:"<i></i>Coming very soon",
+  soon:"<i></i>Available now, free",cta:"Start for free",cta_n:"Right in your phone or computer browser. Nothing to download.",
   h1:"Plan what your&nbsp;baby&nbsp;eats",
   lead:"What I wish I'd had when my baby started eating.",
   gift:"Sign up and get my <b>starter guide</b> for free.",
@@ -606,7 +605,7 @@ const I18N={
   me_alt:"Martina with Pol",
   me_h:"Why&nbsp;I&nbsp;made this app",
   me_p1:"I'm Martina, a product designer and Pol's mum. When he started eating I tried the apps out there and none of them worked for the everyday: knowing what was next, what he'd already tried and how I'd served it.",
-  me_p2:"So I made my own. Over the past few weeks other mums and dads have been testing it, we've improved it with their feedback, and very soon I'm opening it up to everyone.",
+  me_p2:"So I made my own. Over the past few weeks other mums and dads have been testing it, we've improved it with their feedback, and now it's open to everyone.",
   me_li:"My LinkedIn",
   g_h:"Your&nbsp;free starter&nbsp;guide",
   g1:"When to start and the signs they're ready",
@@ -619,14 +618,14 @@ const I18N={
   b1_t:"When to start solids",b1_s:"The 4 signs your baby is ready",
   b2_t:"Gagging or choking",b2_s:"How to tell them apart and what to do",
   b_more:"See all articles",
-  privacy:"Privacy",login:"Beta",
+  privacy:"Privacy",login:"Log in",
   foot:"General information based on the recommendations of the "+AEP+" (Spanish Association of Pediatrics). This app does not provide medical diagnosis or replace a visit to your paediatrician.",
   ok_h:"You're&nbsp;in!",ok_p:"Your guide is on its way to your inbox.",ok_pdf:"Open the guide (PDF)",ok_share:"Share it with another parent",
   err_email:"Check your email, something seems to be missing.",
   err_ok:"Tick the box so we can email you.",
   saving:"Saving…",
   err_save:"We couldn't save it. Please try again in a moment.",
-  share:"Check out this app for planning a baby's first foods. It's coming very soon and there's a free starter guide.",
+  share:"Check out this app for planning a baby's first foods. It's free and there's a starter guide too.",
   copied:"Link copied"
  },
  es:{
@@ -637,7 +636,7 @@ const I18N={
   err_ok:"Marca la casilla para que podamos escribirte.",
   saving:"Guardando…",
   err_save:"No se ha podido guardar. Prueba otra vez en un momento.",
-  share:"Mira esta app para planificar los primeros alimentos del bebé. Sale muy pronto y regalan una guía para empezar.",
+  share:"Mira esta app para planificar los primeros alimentos del bebé. Es gratis y regalan una guía para empezar.",
   copied:"Enlace copiado"
  }
 };
@@ -792,7 +791,12 @@ const STAR='<svg viewBox="0 0 24 24"><polygon points="12,1.5 14.9,8.4 22.4,9.1 1
 document.querySelectorAll(".phone img").forEach(img=>{const f=()=>img.closest(".phone").classList.add("empty");if(img.complete&&!img.naturalWidth)f();img.addEventListener("error",f)});
 
 
-/* ======= Lista de espera (Firestore) ======= */
+/* ======= Tiendas: pon aquí el enlace cuando la app esté publicada en cada tienda.
+   Mientras estén vacíos, los botones no se ven. ======= */
+const STORES={ios:"",android:""};
+(()=>{let any=0;document.querySelectorAll("[data-store]").forEach(a=>{const u=STORES[a.dataset.store];if(u){a.href=u;any=1}else a.remove()});if(any)document.querySelector(".stores").hidden=false})();
+
+/* ======= Email para la guía (Firestore + MailerLite) ======= */
 const CFG={apiKey:"AIzaSyBS8bb9UlOaOCJE92cpWE4nAqIFDuerypQ",authDomain:"primeros-alimentos.firebaseapp.com",projectId:"primeros-alimentos",appId:"1:210048481917:web:f7a4e8f31d067a7152cf14"};
 const ORIGEN=(()=>{try{const q=new URLSearchParams(location.search);return(q.get("o")||q.get("utm_source")||"directo").slice(0,40)}catch(e){return"directo"}})();
 let fb=null;
