@@ -334,74 +334,54 @@ footer{background:#0b0b24}
 @media (min-width:820px){.cmd .cmdc{grid-template-columns:1.25fr 1fr;padding:22px}.cmd .cmdt{padding:10px 18px 10px 0}}
 .okcom{display:block;margin:16px auto 0;font-weight:700;color:var(--terra);text-decoration:none}.okcom:hover{text-decoration:underline}
 
-/* ===== Portada: El comedor en directo de fondo ===== */
-.toplogo{position:absolute;z-index:3;top:calc(64px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1.5px solid var(--line);border-radius:22px;padding:14px 26px 8px;box-shadow:0 8px 24px rgba(20,18,60,.12)}
-.logo.tl2{width:min(230px,62vw)!important;margin:0!important;display:block}
-@media (min-width:900px){.toplogo{top:28px}}
-.cap{position:absolute;z-index:3;top:calc(66px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(340px,calc(100% - 40px));text-align:center;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1.5px solid var(--line);border-radius:18px;padding:10px 16px;text-decoration:none;color:var(--ink);box-shadow:0 8px 24px rgba(20,18,60,.12)}
-.cap b{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;letter-spacing:.03em;color:var(--terra);font-size:1.05rem}
-.cap span{display:block;font-size:.84rem;line-height:1.35}
-.logo.tl{width:min(170px,50%)!important;margin:-6px auto 4px!important}
-@media (min-width:900px){.cap{left:auto;right:48px;transform:none;top:90px}}
-.hero.hlive{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 0 calc(22px + env(safe-area-inset-bottom,0px))!important;min-height:100svh}
-.hero.hlive .bag{display:none}
-.scene{position:absolute;inset:0;z-index:0;background:var(--bg)}
-.scene .poster,.scene iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;display:block}
-.scene iframe{pointer-events:none;opacity:0;transition:opacity 1.2s ease}
-.scene iframe.on{opacity:1}
-.scene .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,transparent 60%,color-mix(in srgb,var(--bg) 70%,transparent) 88%,var(--bg) 100%)}
-.sign{position:absolute;z-index:3;top:calc(70px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%) rotate(-2deg);transform-origin:50% -40px;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:12px 22px 6px;box-shadow:0 10px 0 color-mix(in srgb,var(--terra) 55%,transparent),0 18px 30px rgba(20,18,60,.18);animation:sway 6s ease-in-out infinite}
-.sign i{position:absolute;top:-70px;width:2px;height:70px;background:color-mix(in srgb,var(--ink) 45%,transparent)}
-.sign i:first-child{left:22%}.sign i:nth-child(2){right:22%}
-.sign .logo{width:min(200px,52vw)!important;margin:0!important}
-@keyframes sway{0%,100%{transform:translateX(-50%) rotate(-2deg)}50%{transform:translateX(-50%) rotate(1.5deg)}}
-.hc.ticket{position:relative;z-index:3;pointer-events:auto;width:min(460px,calc(100% - 28px));padding:22px 20px 18px!important;background:var(--card);border:1.5px solid var(--line);border-radius:26px;box-shadow:0 14px 40px rgba(20,18,60,.16)}
-.hc.ticket h1{margin-top:2px!important;font-size:clamp(1.7rem,7vw,2.3rem)}
-.hc.ticket .lead{margin-bottom:18px!important}
-.incom{display:block;margin-top:14px;padding-top:14px;border-top:1.5px dashed var(--line);font-size:.84rem;line-height:1.45;color:var(--mute);text-decoration:none}
-.incom:hover{color:var(--terra)}
-.hero>.soon i{background:#e2493f}
-@media (max-width:899px){.scene{bottom:auto;height:62%}.hc.ticket{margin-top:56svh}}
+/* ===== Portada centrada en la app ===== */
+.hero.happ{padding-bottom:120px}
+.hshot{position:relative;z-index:2;margin-top:34px}
+.hphone{width:min(250px,64vw)!important;transform:rotate(-3deg)}
+.stores{gap:12px}
+.store{display:inline-flex;align-items:center;gap:10px;padding:10px 18px 10px 14px;border-radius:16px;background:var(--ink);color:var(--bg);border:0;text-align:left;line-height:1.1;min-width:180px}
+.store svg{width:26px;height:26px;flex:none}
+.store small{display:block;font-size:.7rem;font-weight:600;opacity:.8}
+.store b{display:block;font-size:1.05rem}
+.store.web{background:var(--terra);color:#fff}
+.cmdimg{position:relative;overflow:hidden}
+.cmdimg .cmdf{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;opacity:0;transition:opacity 1.2s;z-index:1}
+.cmdimg .cmdf.on{opacity:1}
+.cmdimg .cmdlive{z-index:2}
 @media (min-width:900px){
-  .hero.hlive{align-items:flex-start;padding-left:48px!important;padding-bottom:48px!important}
-  .scene .shade{background:linear-gradient(to bottom,transparent 82%,var(--bg) 100%)}
-  .sign{left:auto;right:8%;transform:rotate(-2deg);animation:sway2 6s ease-in-out infinite}
-  .sign .logo{width:230px!important}
-  @keyframes sway2{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(1.5deg)}}
+  .hero.happ{flex-direction:row;gap:70px;padding-left:6vw;padding-right:6vw}
+  .hero.happ .hc{text-align:left;align-items:flex-start;max-width:520px}
+  .hero.happ .hc .logo{margin-left:-10px}
+  .hero.happ .cta{align-items:flex-start}
+  .hero.happ .stores{justify-content:flex-start}
+  .hshot{margin-top:0}
+  .hphone{width:270px!important}
 }
-@media (prefers-reduced-motion:reduce){.sign{animation:none}}
 </style>
 <script src="/consent.js" defer></script>
 </head>
 <body>
 
-<header class="hero hlive" id="top">
-  <div class="scene" aria-hidden="true">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="/capturas/comedor-dark.jpg"><img class="poster" src="/capturas/comedor.jpg" alt=""></picture>
-    <iframe class="cmdf" title="El comedor en directo" tabindex="-1" data-src="/comedor/?embed"></iframe>
-    <div class="shade"></div>
-  </div>
-  <div class="toplogo" data-obs><svg class="logo tl2" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg></div>
-  
+<header class="hero happ" id="top">
+  <span class="soon" data-obs data-i18n="soon"><i></i>Ya disponible, gratis</span>
   <nav class="tnav"><a href="/blog/">Blog</a></nav>
   <div class="bag" id="bag" aria-hidden="true"></div>
 
-  <div class="hc ticket">
-    
-    
+  <div class="hc">
+    <svg class="logo" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg>
     <h1 data-obs data-i18n="h1">Planifica lo&nbsp;que&nbsp;come tu&nbsp;bebé</h1>
     <p class="lead" data-obs data-i18n="lead">Lo que me habría encantado tener cuando mi bebé empezó a comer.</p>
 
     <div class="cta" data-obs>
-      <a class="btn big" href="https://app.primerosalimentos.com/" data-i18n="cta">Empezar gratis</a>
       <div class="stores" hidden>
-        <a class="store" data-store="ios" target="_blank" rel="noopener">App Store</a>
+        <a class="store" data-store="ios" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg><span><small data-i18n="st_s">Descárgala en</small><b>App Store</b></span></a>
         <a class="store" data-store="android" target="_blank" rel="noopener">Google Play</a>
+        <a class="store web" href="https://app.primerosalimentos.com/"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><small data-i18n="wb_s">Úsala en el</small><b data-i18n="wb_b">navegador</b></span></a>
       </div>
-      <p class="ctan" data-i18n="cta_n">Para iPhone, o desde el navegador del móvil o del ordenador.</p>
-      <a class="incom" href="/comedor/" data-i18n="in_com">Ver El comedor en grande →</a>
+      <p class="ctan" data-i18n="cta_n">Gratis. Tu cuenta es la misma en el móvil y en el ordenador.</p>
     </div>
   </div>
+  <div class="hshot" data-obs><figure class="phone hphone"><picture><source media="(prefers-color-scheme: dark)" srcset="/capturas/captura-2-dark.jpg" data-shot="2" data-dk><img data-shot="2" src="/capturas/captura-2.jpg" alt="Pantalla del menú de la semana" data-i18n-alt="s1_alt"></picture><div class="ph"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><rect class="o" x="20" y="28" width="9" height="16" rx="3" fill="#8bbf7a" /><ellipse class="o" cx="14" cy="24" rx="9" ry="9" fill="#4a8a4a" /><ellipse class="o" cx="34" cy="24" rx="9" ry="9" fill="#4a8a4a" /><ellipse class="o" cx="24" cy="16" rx="10" ry="10" fill="#4a8a4a" /><ellipse class="o" cx="24" cy="26" rx="8" ry="8" fill="#4a8a4a" /><path d="M16 12c2-3 5-4 8-4-4 1-6 3-8 4z" fill="#fff" opacity=".45" stroke="none"/></svg>Captura 2<br>/capturas/captura-2.jpg</div></figure></div>
 </header>
 
 
@@ -462,7 +442,18 @@ footer{background:#0b0b24}
   </section>
 
   
-
+  <section class="cmd" id="comedor">
+    <div class="wrap">
+      <div class="cmdc">
+        <a class="cmdimg" href="/comedor/" aria-label="Entrar al comedor"><iframe class="cmdf" title="El comedor" tabindex="-1" data-src="/comedor/?embed&amp;mini"></iframe><picture><source media="(prefers-color-scheme: dark)" srcset="/capturas/comedor-dark.jpg"><img src="/capturas/comedor.jpg" alt="El comedor de Primeros alimentos: cuatro bebés comiendo en las mesas del puesto" loading="lazy" width="1200" height="800"></picture><span class="cmdlive"><i></i><span data-i18n="cm_live">En directo</span></span></a>
+        <div class="cmdt">
+          <h2 data-i18n="cm_h">El&nbsp;comedor</h2>
+          <p data-i18n="cm_p">Mira en directo qué están comiendo ahora mismo los bebés que usan la app. Cada bebé es una comida que su familia acaba de apuntar, de forma anónima.</p>
+          <a class="btn" href="/comedor/" data-i18n="cm_btn">Verlo en directo</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="me">
     <div class="mefr" aria-hidden="true"><span style="left:4%;top:12%;--s:52px"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><path class="o" d="M7 15c11-5 23-5 34 0-1 14-9 27-17 29C16 42 8 29 7 15z" fill="#e2493f" /><path class="o" d="M24 14l-9-4 5 4-7 2 8 2 3 5 3-5 8-2-7-2 5-4z" fill="#6aa86f" /><circle cx="16" cy="22" r="1.6" fill="#ffe9a8" stroke="none"/><circle cx="24" cy="24" r="1.6" fill="#ffe9a8" stroke="none"/><circle cx="32" cy="22" r="1.6" fill="#ffe9a8" stroke="none"/><circle cx="20" cy="30" r="1.6" fill="#ffe9a8" stroke="none"/><circle cx="28" cy="31" r="1.6" fill="#ffe9a8" stroke="none"/><circle cx="24" cy="37" r="1.6" fill="#ffe9a8" stroke="none"/></svg></span><span style="left:38%;top:6%;--s:40px;--d:-3s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><path class="o" d="M5 31C8 17 22 8 41 10c-1 17-13 29-34 25z" fill="#6aa84a" /><circle cx="14" cy="27" r="3.4" fill="#bfe08a" stroke="none"/><circle cx="22" cy="23" r="3.4" fill="#bfe08a" stroke="none"/><circle cx="30" cy="19" r="3.4" fill="#bfe08a" stroke="none"/><circle cx="36" cy="15" r="3.4" fill="#bfe08a" stroke="none"/><path class="o" d="M5 31c-2 3-3 5-3 7" fill="none"/></svg></span><span style="right:6%;top:10%;--s:56px;--d:-5s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><path class="o" d="M9 8c3-1 5 1 5 4 0 15 9 22 25 20 3 0 4 4 1 6C21 42 5 34 5 14c0-3 2-5 4-6z" fill="#f2cf4a" /><path class="o" d="M7 7l4-2 3 4-4 2z" fill="#7a5a2d" /><path d="M16 20c3 8 9 13 17 15-9-1-16-6-17-15z" fill="#fff" opacity=".45" stroke="none"/></svg></span><span style="left:7%;bottom:10%;--s:46px;--d:-2s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><rect class="o" x="20" y="28" width="9" height="16" rx="3" fill="#8bbf7a" /><ellipse class="o" cx="14" cy="24" rx="9" ry="9" fill="#4a8a4a" /><ellipse class="o" cx="34" cy="24" rx="9" ry="9" fill="#4a8a4a" /><ellipse class="o" cx="24" cy="16" rx="10" ry="10" fill="#4a8a4a" /><ellipse class="o" cx="24" cy="26" rx="8" ry="8" fill="#4a8a4a" /><path d="M16 12c2-3 5-4 8-4-4 1-6 3-8 4z" fill="#fff" opacity=".45" stroke="none"/></svg></span><span style="left:33%;bottom:5%;--s:38px;--d:-6s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><ellipse class="o" cx="15" cy="32" rx="10" ry="10" fill="#4a5ab0" /><ellipse class="o" cx="33" cy="32" rx="10" ry="10" fill="#4a5ab0" /><ellipse class="o" cx="24" cy="20" rx="10" ry="10" fill="#4a5ab0" /><path class="o" d="M0 0c4-7 13-7 16-3-1 7-9 10-16 3z" fill="#6aa86f" transform="translate(22 8) rotate(-30) scale(0.8)"/><circle cx="12" cy="29" r="1.6" fill="#fff" stroke="none"/><circle cx="30" cy="29" r="1.6" fill="#fff" stroke="none"/><circle cx="21" cy="17" r="1.6" fill="#fff" stroke="none"/></svg></span><span style="right:9%;bottom:14%;--s:50px;--d:-4s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><path class="o" d="M24 4c6 0 9 8 9 14 0 4 8 8 8 17 0 6-7 10-17 10S7 41 7 35c0-9 8-13 8-17 0-6 3-14 9-14z" fill="#4a7a3c" /><path class="o" d="M24 12c4 0 6 6 6 10 0 3 6 6 6 12 0 5-5 8-12 8s-12-3-12-8c0-6 6-9 6-12 0-4 2-10 6-10z" fill="#d9e08a" stroke="none"/><ellipse class="o" cx="24" cy="32" rx="6" ry="6" fill="#8a5a34" /></svg></span><span style="right:30%;bottom:4%;--s:36px;--d:-1s"><svg class="fd" viewBox="-3 -3 54 54" aria-hidden="true"><path class="o" d="M24 9c5 0 6 5 6 9 0 4 9 7 9 16 0 7-7 11-15 11S9 41 9 34c0-9 9-12 9-16 0-4 1-9 6-9z" fill="#b9d05a" /><path class="o" d="M24 9c0-3 1-5 3-6" fill="none"/><path class="o" d="M0 0c4-7 13-7 16-3-1 7-9 10-16 3z" fill="#6aa86f" transform="translate(26 6) rotate(-20) scale(0.9)"/><path d="M13 33c0-4 2-6 4-8-1 3-1 6 0 9z" fill="#fff" opacity=".45" stroke="none"/></svg></span></div>
@@ -556,7 +547,7 @@ const I18N={
   _title:"Primeros Alimentos · Planifica el que menja el teu nadó",
   _desc:"L'app per planificar els primers aliments del teu nadó, amb les recomanacions de l'AEP. Gratis, al mòbil o a l'ordinador.",
   lang_l:"Idioma",
-  soon:"<i></i>Ja disponible, gratis",live:"<i></i>En directe",in_com:"Veure El menjador en gran →",cap_h:"El menjador",cap_p:"El que estan menjant ara mateix els nadons que fan servir l'app",cta:"Començar gratis",cta_n:"Per a iPhone, o des del navegador del mòbil o de l'ordinador.",
+  soon:"<i></i>Ja disponible, gratis",cta:"Començar gratis",cta_n:"Gratis. El teu compte és el mateix al mòbil i a l'ordinador.",st_s:"Descarrega-la a",wb_s:"Fes-la servir al",wb_b:"navegador",
   h1:"Planifica el&nbsp;que&nbsp;menja el&nbsp;teu&nbsp;nadó",
   lead:"El que m'hauria encantat tenir quan el meu nadó va començar a menjar.",
   gift:"Apunta't i et regalo la <b>guia per començar</b>.",
@@ -613,7 +604,7 @@ const I18N={
   _title:"Primeros Alimentos · Plan what your baby eats",
   _desc:"The app to plan your baby's first foods, following the recommendations of the Spanish Association of Pediatrics (AEP). Free, on your phone or computer.",
   lang_l:"Language",
-  soon:"<i></i>Available now, free",live:"<i></i>Live",in_com:"See the dining room up close →",cap_h:"The dining room",cap_p:"What the babies using the app are eating right now",cta:"Start for free",cta_n:"On iPhone, or right in your phone or computer browser.",
+  soon:"<i></i>Available now, free",cta:"Start for free",cta_n:"Free. Same account on your phone and your computer.",st_s:"Download on the",wb_s:"Use it in your",wb_b:"browser",
   h1:"Plan what your&nbsp;baby&nbsp;eats",
   lead:"What I wish I'd had when my baby started eating.",
   gift:"Sign up and get my <b>starter guide</b> for free.",
@@ -828,20 +819,16 @@ const STAR='<svg viewBox="0 0 24 24"><polygon points="12,1.5 14.9,8.4 22.4,9.1 1
 document.querySelectorAll(".phone img").forEach(img=>{const f=()=>img.closest(".phone").classList.add("empty");if(img.complete&&!img.naturalWidth)f();img.addEventListener("error",f)});
 
 
-/* ======= Portada: El comedor en directo. Primero se ve la foto; el 3D entra detrás cuando ha cargado. ======= */
-(()=>{const f=document.querySelector(".cmdf");if(!f)return;
-  const save=navigator.connection&&navigator.connection.saveData;
+/* ======= El comedor: el render en directo dentro de su caja cuando se ve en pantalla ======= */
+(()=>{const f=document.querySelector(".cmdf");if(!f||!("IntersectionObserver" in window))return;
   let gl=false;try{gl=!!document.createElement("canvas").getContext("webgl")}catch(e){}
-  if(save||!gl)return;
-  const go=()=>{f.addEventListener("load",()=>setTimeout(()=>f.classList.add("on"),1500),{once:true});f.src=f.dataset.src};
-  if(document.readyState==="complete")setTimeout(go,300);else addEventListener("load",()=>setTimeout(go,300),{once:true});
-  document.addEventListener("visibilitychange",()=>{try{f.contentWindow.postMessage(document.hidden?"pause":"play","*")}catch(e){}});
-})();
+  if(!gl||(navigator.connection&&navigator.connection.saveData))return;
+  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();f.addEventListener("load",()=>setTimeout(()=>f.classList.add("on"),1500),{once:true});f.src=f.dataset.src}},{rootMargin:"200px"});io.observe(f)})();
 
 /* ======= Tiendas: pon aquí el enlace cuando la app esté publicada en cada tienda.
    Mientras estén vacíos, los botones no se ven. ======= */
 const STORES={ios:"https://apps.apple.com/es/app/primeros-alimentos/id6825301376",android:""};
-(()=>{let any=0;document.querySelectorAll("[data-store]").forEach(a=>{const u=STORES[a.dataset.store];if(u){a.href=u;any=1}else a.remove()});if(any)document.querySelector(".stores").hidden=false})();
+(()=>{let any=0;document.querySelectorAll("[data-store]").forEach(a=>{const u=STORES[a.dataset.store];if(u){a.href=u;any=1}else a.remove()});document.querySelector(".stores").hidden=false})();
 
 /* ======= Email para la guía (Firestore + MailerLite) ======= */
 const CFG={apiKey:"AIzaSyBS8bb9UlOaOCJE92cpWE4nAqIFDuerypQ",authDomain:"primeros-alimentos.firebaseapp.com",projectId:"primeros-alimentos",appId:"1:210048481917:web:f7a4e8f31d067a7152cf14"};

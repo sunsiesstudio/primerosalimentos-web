@@ -118,8 +118,8 @@ body.sh header{opacity:0}
 
 <script>window.PA_LIVE=1;
 /* ?embed: el comedor de fondo en la portada de la web. Sin botones ni fichas, girando despacio. */
-window.PA_EMBED=/[?&]embed\b/.test(location.search);if(window.PA_EMBED)document.documentElement.classList.add('embed')</script>
-<style>html.embed header,html.embed .sheet,html.embed #tags{display:none!important}html.embed .toast{bottom:22%;pointer-events:none!important}@media(min-width:900px){html.embed .toast{bottom:auto;top:46%;left:72%}}</style>
+window.PA_EMBED=/[?&]embed\b/.test(location.search);if(window.PA_EMBED)document.documentElement.classList.add('embed');if(/[?&]mini\b/.test(location.search))document.documentElement.classList.add('mini')</script>
+<style>html.embed header,html.embed .sheet,html.embed #tags,html.mini .toast{display:none!important}html.embed .toast{bottom:22%;pointer-events:none!important}@media(min-width:900px){html.embed .toast{bottom:auto;top:46%;left:72%}}</style>
 </head>
 <body>
 <canvas id="c"></canvas>
