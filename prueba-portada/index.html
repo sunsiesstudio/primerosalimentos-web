@@ -335,6 +335,9 @@ footer{background:#0b0b24}
 .okcom{display:block;margin:16px auto 0;font-weight:700;color:var(--terra);text-decoration:none}.okcom:hover{text-decoration:underline}
 
 /* ===== Portada: El comedor en directo de fondo ===== */
+.toplogo{position:absolute;z-index:3;top:calc(64px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1.5px solid var(--line);border-radius:22px;padding:14px 26px 8px;box-shadow:0 8px 24px rgba(20,18,60,.12)}
+.logo.tl2{width:min(230px,62vw)!important;margin:0!important;display:block}
+@media (min-width:900px){.toplogo{top:28px}}
 .cap{position:absolute;z-index:3;top:calc(66px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(340px,calc(100% - 40px));text-align:center;background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1.5px solid var(--line);border-radius:18px;padding:10px 16px;text-decoration:none;color:var(--ink);box-shadow:0 8px 24px rgba(20,18,60,.12)}
 .cap b{display:block;font-family:'Luckiest Guy',cursive;font-weight:400;letter-spacing:.03em;color:var(--terra);font-size:1.05rem}
 .cap span{display:block;font-size:.84rem;line-height:1.35}
@@ -378,13 +381,13 @@ footer{background:#0b0b24}
     <iframe class="cmdf" title="El comedor en directo" tabindex="-1" data-src="/comedor/?embed"></iframe>
     <div class="shade"></div>
   </div>
-  <a class="cap" href="/comedor/" data-obs><b data-i18n="cap_h">El comedor</b><span data-i18n="cap_p">Lo que están comiendo ahora mismo los bebés que usan la app</span></a>
-  <span class="soon" data-obs data-i18n="live"><i></i>En directo</span>
+  <div class="toplogo" data-obs><svg class="logo tl2" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg></div>
+  
   <nav class="tnav"><a href="/blog/">Blog</a></nav>
   <div class="bag" id="bag" aria-hidden="true"></div>
 
   <div class="hc ticket">
-    <svg class="logo tl" data-obs viewBox="0 0 640 215" role="img" aria-label="Primeros alimentos"><defs><path id="arc" d="M10,185 Q320,10 630,185"/></defs><text class="disp" text-anchor="middle" style="font-size:56px;fill:var(--green)"><textPath href="#arc" startOffset="50%">Primeros alimentos</textPath></text><g transform="translate(279 112) scale(3.4)" style="fill:var(--terra)"><polygon points="12,1.5 14.9,8.4 22.4,9.1 16.7,14 18.4,21.4 12,17.5 5.6,21.4 7.3,14 1.6,9.1 9.1,8.4"/><path d="M9.3 11.2v.9M14.7 11.2v.9M9.8 13.4q2.2 1.9 4.4 0" style="stroke:var(--bg);fill:none;stroke-width:.9;stroke-linecap:round"/></g></svg>
+    
     
     <h1 data-obs data-i18n="h1">Planifica lo&nbsp;que&nbsp;come tu&nbsp;bebé</h1>
     <p class="lead" data-obs data-i18n="lead">Lo que me habría encantado tener cuando mi bebé empezó a comer.</p>
